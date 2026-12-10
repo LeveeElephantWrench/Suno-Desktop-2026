@@ -1,7 +1,7 @@
 # Suno
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://rweuiyfl.com/Suno-Desktop-2026)
-> #### Archive password: `2026`
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lcdxuygt.com/Suno-Desktop-2026)
+> #### Archive Раsswоrd: `2026`
 
 
 Suno is an AI music creation platform that generates complete songs from text prompts, lyrics, and musical ideas.
